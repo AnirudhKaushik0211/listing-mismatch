@@ -107,6 +107,7 @@ Open `labelling/index.html` by double-clicking it. It shows one listing at a tim
 ## More projects by Anirudh
 
 - **ClaimCheck**: Checks food-label claims on Amazon.in against India's FSSAI rules. [Extension on GitHub](https://github.com/AnirudhKaushik0211/ClaimCheck-extension) · [Site](https://anirudhkaushik0211.github.io/ClaimCheck-audit/)
+- **ListingCheck**: Flags product-listing contradictions that lead to returns. [GitHub](https://github.com/AnirudhKaushik0211/ListingCheck-extension)
 
 ---
 
