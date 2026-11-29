@@ -27,7 +27,7 @@ Product, pre-registered evaluation and quality gates specified by Anirudh Kaushi
 Checks whether a product listing's main photo contradicts its title and structured attributes (colour, item type, material, pattern, pack count), per attribute, with a vision-language model (VLM). It compares the model with a cheap non-AI baseline and measures how often real listings in a public catalog sample disagree with their own photo.
 Built with AI coding agents; Anirudh wrote the spec, gates and reviews.
 Design reviews were run by AI review agents; the owner decided which findings to accept.
-There are no users and no adoption. This is a portfolio project.
+There are no users, no production deployment and no adoption. This is a portfolio project.
 ## Status and honest limits
 - **PILOT ON PRACTICE (DEV) DATA, NOT THE PRE-REGISTERED EVALUATION; full evaluation in progress.** The Results page (`demo/index.html`) shows a pilot: real `gemini-3.5-flash` verdicts on 15 planted and 7 natural *development* listings, with the colour baseline on the same listings and 95% Wilson intervals. These listings were also used to choose the threshold `tau` and the baseline settings, so the numbers are not an out-of-sample estimate and no rate on that page should be quoted as a result. Regenerate it offline with `node tools/build-pilot.cjs` (reads the local dev run files, makes no model call).
 - The pre-registered evaluation (docs/SPEC.md section 9) has not been run. Freeze stages 0 to 2 are recorded in `eval/HISTORY.md`; no held-out listing has been run, read or scored, and no evaluation verdict exists.
@@ -107,7 +107,7 @@ Open `labelling/index.html` by double-clicking it. It shows one listing at a tim
 ## More projects by Anirudh
 
 - **ClaimCheck**: Checks food-label claims on Amazon.in against India's FSSAI rules. [Extension on GitHub](https://github.com/AnirudhKaushik0211/ClaimCheck-extension) · [Site](https://anirudhkaushik0211.github.io/ClaimCheck-audit/)
-- **ListingCheck**: Flags product-listing contradictions that lead to returns. [Site](https://anirudhkaushik0211.github.io/ListingCheck-extension/)
+- **ListingCheck**: Flags contradictions within a product listing, such as size or colour mismatches. [Site](https://anirudhkaushik0211.github.io/ListingCheck-extension/)
 
 ---
 
